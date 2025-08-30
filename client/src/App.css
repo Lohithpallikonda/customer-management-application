@@ -1,0 +1,270 @@
+/* ==========================================================================
+   DOODLE STYLE - PROFESSIONAL LAYOUT REFINEMENT 🎨
+   ========================================================================== */
+
+/* --- 1. Global Styles & Doodle Font --- */
+:root {
+  --background-color: #fefcf2;
+  --main-text-color: #2c3e50;
+  --primary-color: #3498db;
+  --accent-color: #f1c40f;
+  --danger-color: #e74c3c;
+  --border-color: #2c3e50;
+  --site-width: 1200px; /* Max width for our content */
+}
+
+body {
+  margin: 0;
+  font-family: 'Patrick Hand', sans-serif;
+  background-color: var(--background-color);
+  color: var(--main-text-color);
+  font-size: 18px;
+}
+
+/* --- 2. Proper Website Layout & Structure --- */
+.site-container {
+  max-width: var(--site-width);
+  margin: 0 auto; /* This centers the container */
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header {
+  padding: 2rem 0;
+  text-align: center;
+  border-bottom: 3px dashed var(--border-color);
+  margin-bottom: 2rem;
+}
+
+.site-content {
+  flex-grow: 1; /* This pushes the footer down */
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  border-top: 2px dashed #00000020;
+}
+
+
+/* --- 3. Refined Headings & Navigation --- */
+/* Here we add the letter-spacing you wanted! */
+h1, h2, h3, h4 {
+  font-family: 'Kalam', cursive;
+  letter-spacing: 2px; /* Increased space between letters */
+  margin-top: 0;
+}
+
+.site-header h1 {
+  font-size: 3rem;
+  color: var(--border-color);
+  text-transform: uppercase; /* Makes the main title look official */
+  margin: 0 0 1.5rem 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav a {
+  font-family: 'Kalam', cursive;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: var(--primary-color);
+  transition: transform 0.2s ease-in-out;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  transform: rotate(-3deg) scale(1.1);
+}
+
+/* --- 4. The Doodle Table Style --- */
+/* This section remains largely the same, but will now live inside the centered layout */
+.customer-table {
+  width: 100%;
+  border-spacing: 0;
+  margin-top: 1rem;
+  border: 2px solid var(--border-color);
+  background-color: white;
+  border-radius: 15px 255px 15px 225px / 255px 15px 225px 15px;
+  box-shadow: 5px 5px 0px var(--border-color);
+  overflow: hidden;
+}
+
+.customer-table th, .customer-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 2px dashed #00000020;
+}
+
+.customer-table th {
+  font-family: 'Kalam', cursive;
+  font-size: 1.4rem;
+  background-color: var(--accent-color);
+  color: var(--border-color);
+}
+
+.customer-table tbody tr:hover {
+  background-color: #3498db20;
+}
+
+.customer-table td .customer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* ... [All other component styles like forms, buttons, cards, etc., remain the same] ... */
+/* Paste the rest of your component styles (forms, buttons, etc.) from the previous step here. */
+/* For brevity, I'll only list the sections to ensure you have them. */
+
+/* --- Re-applying card styles to other elements that need them --- */
+.customer-form, .address-form, .customer-details-card, .address-card, .filters, .error-message {
+  background: white;
+  border: 2px solid var(--border-color);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 15px 255px 15px 225px / 255px 15px 225px 15px;
+  box-shadow: 5px 5px 0px var(--border-color);
+  transition: all 0.2s ease-in-out;
+}
+
+/* --- Buttons that POP! --- */
+button, .action-link {
+  font-family: 'Kalam', cursive;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: var(--border-color);
+  box-shadow: 3px 3px 0px var(--border-color);
+  transition: all 0.1s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+}
+button:hover, .action-link:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--border-color);
+  background-color: #f3d148;
+}
+button.action-button-delete {
+  background-color: var(--danger-color);
+  color: white;
+}
+button.action-button-delete:hover {
+  background-color: #c0392b;
+}
+
+/* Other styles like forms, filters, pagination, etc., would follow */
+/* (Assuming they are already in your file from the previous step) */
+
+
+/* --- Responsive Tweaks --- */
+/* Your existing responsive styles for the table and other elements are still great! */
+@media (max-width: 480px) {
+  .site-header h1 {
+    font-size: 2rem;
+  }
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  /* The mobile table styles from the previous step go here */
+  .customer-table thead { display: none; }
+  .customer-table, .customer-table tbody, .customer-table tr, .customer-table td { display: block; width: 100%; }
+  .customer-table tr { margin-bottom: 1rem; border: 2px solid var(--border-color); border-radius: 10px; }
+  .customer-table td { text-align: right; padding-left: 50%; position: relative; border-bottom: 1px solid #eee; }
+  .customer-table td:last-child { border-bottom: 0; }
+  .customer-table td::before { content: attr(data-label); position: absolute; left: 0; width: 45%; padding-left: 15px; font-weight: bold; font-family: 'Kalam', cursive; text-align: left; }
+}
+
+/* --- 4a. Doodle Cards & Containers --- */
+/* This is the main style for our bordered, sketchy containers */
+.customer-form, .address-form, .customer-details-card, .address-card, .filters, .error-message {
+  background: white;
+  border: 2px solid var(--border-color);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem; /* Increased margin for better separation */
+  border-radius: 15px 255px 15px 225px / 255px 15px 225px 15px;
+  box-shadow: 5px 5px 0px var(--border-color);
+  transition: all 0.2s ease-in-out;
+}
+
+/* --- 4b. Filter Bar Specifics --- */
+.filters {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+  align-items: center;
+  gap: 1.5rem; /* Increased space between filter items */
+}
+
+/* --- 5. Funky Forms & Inputs --- */
+.customer-form label, .address-form label {
+  font-family: 'Kalam', cursive;
+  font-size: 1.2rem;
+}
+
+input[type="text"],
+textarea {
+  font-family: 'Patrick Hand', sans-serif;
+  font-size: 1.1rem;
+  border: 2px solid var(--border-color);
+  padding: 0.75rem;
+  background: transparent;
+  border-radius: 8px;
+  box-sizing: border-box;
+  width: 100%; /* Default to full width, we'll override where needed */
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-color);
+}
+
+/* THIS IS THE KEY FIX: Style inputs inside the filter bar */
+.filters input[type="text"] {
+  width: auto; /* Let the flexbox handle the width */
+  flex-grow: 1; /* Allow inputs to grow and share space */
+  min-width: 150px; /* Prevent them from getting too squished */
+}
+
+/* --- 6. Buttons that POP! --- */
+button, .action-link {
+  font-family: 'Kalam', cursive;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: var(--border-color);
+  box-shadow: 3px 3px 0px var(--border-color);
+  transition: all 0.1s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center; /* Ensures text is centered */
+  white-space: nowrap; /* Prevents text like "Clear Filters" from wrapping */
+}
+button:hover, .action-link:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--border-color);
+  background-color: #f3d148;
+}
+button.action-button-delete {
+  background-color: var(--danger-color);
+  color: white;
+}
+button.action-button-delete:hover {
+  background-color: #c0392b;
+}
